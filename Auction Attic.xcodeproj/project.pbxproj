@@ -1,0 +1,409 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		063A1E47196E46BEAD042B5C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CDDACAA2FCE74204232AF43 /* OnboardingView.swift */; };
+		08EA96FFD0BA9FF6E3534DA6 /* LiveAuctionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C4EA3B6EA0A1E49D450302 /* LiveAuctionView.swift */; };
+		0E5553DFB5DA557FE44A69DA /* ContentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30619D742182F6E2F324C457 /* ContentLibrary.swift */; };
+		2A7E9242E725DD7FB3B0E7F5 /* AuctionFlowViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C5936A2A43B9FB92B54534 /* AuctionFlowViews.swift */; };
+		5EA63BEB240BC83A797BEA6F /* AuctionAtticApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D978B2A722F444C7E8D714B6 /* AuctionAtticApp.swift */; };
+		64561F74DD95EBFA5D626C72 /* Glyphs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A6CB5D587D0671336DFCD49 /* Glyphs.swift */; };
+		68ABD2393494F6D0C4D72989 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0D64C92A8A4FA75F16214E /* RootView.swift */; };
+		6B00113A7C927FFF4C69C019 /* LotGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEA680781DE036F4EB64C06C /* LotGenerator.swift */; };
+		8B81FE659EAB093FCBC41D70 /* WebGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9379596F93B4778E5DEECF06 /* WebGate.swift */; };
+		8F1F4474CDD2EF532AD1A609 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52F17DB0B9FB21EBF80FB25 /* GameModels.swift */; };
+		A9CCF59F89BCD716DCF1CA4C /* AuctionCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32D62960838A89728AF615E /* AuctionCore.swift */; };
+		BFB7159248BD4E3479E8B139 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D13F44499E59B94C65BCADA2 /* Assets.xcassets */; };
+		C02E44B7D32F2C562430EFF8 /* SeedRNG.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15309788014C9637454EE3A /* SeedRNG.swift */; };
+		CECFCC526E41856E1011DDB8 /* CodexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1498920DD30C2F40C6E91095 /* CodexView.swift */; };
+		D4C37C042DF2EE94B2DDC162 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD29E9A5B5220C02F6A577B5 /* Theme.swift */; };
+		DF0B1C1C463D8A363A835D57 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59FCED005F9E0FDF3670952A /* ShopView.swift */; };
+		E6515B8C75239FEFD69CE22D /* MoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250F8A33E600F7F68FA0299C /* MoreViews.swift */; };
+		E90CE2C50049113426863295 /* MarketEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA093AC15968E020663CCDA1 /* MarketEngine.swift */; };
+		E924EA1B975EFF7B529230E8 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A753B39D7D2E9A281AD98812 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1498920DD30C2F40C6E91095 /* CodexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexView.swift; sourceTree = "<group>"; };
+		250F8A33E600F7F68FA0299C /* MoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreViews.swift; sourceTree = "<group>"; };
+		2CDDACAA2FCE74204232AF43 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		30619D742182F6E2F324C457 /* ContentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLibrary.swift; sourceTree = "<group>"; };
+		35C4EA3B6EA0A1E49D450302 /* LiveAuctionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveAuctionView.swift; sourceTree = "<group>"; };
+		3F0D64C92A8A4FA75F16214E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		49645FCB83E0CF2DC066BEDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		59FCED005F9E0FDF3670952A /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		8A6CB5D587D0671336DFCD49 /* Glyphs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glyphs.swift; sourceTree = "<group>"; };
+		9379596F93B4778E5DEECF06 /* WebGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebGate.swift; sourceTree = "<group>"; };
+		A52F17DB0B9FB21EBF80FB25 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		A753B39D7D2E9A281AD98812 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		AEA680781DE036F4EB64C06C /* LotGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotGenerator.swift; sourceTree = "<group>"; };
+		B5C5936A2A43B9FB92B54534 /* AuctionFlowViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionFlowViews.swift; sourceTree = "<group>"; };
+		BD31362C8D3E048DF951B87F /* Auction Attic.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Auction Attic.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD29E9A5B5220C02F6A577B5 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D13F44499E59B94C65BCADA2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D15309788014C9637454EE3A /* SeedRNG.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedRNG.swift; sourceTree = "<group>"; };
+		D978B2A722F444C7E8D714B6 /* AuctionAtticApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionAtticApp.swift; sourceTree = "<group>"; };
+		E32D62960838A89728AF615E /* AuctionCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionCore.swift; sourceTree = "<group>"; };
+		EA093AC15968E020663CCDA1 /* MarketEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		35874E9E40D648E35561D15A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				E32D62960838A89728AF615E /* AuctionCore.swift */,
+				30619D742182F6E2F324C457 /* ContentLibrary.swift */,
+				A52F17DB0B9FB21EBF80FB25 /* GameModels.swift */,
+				AEA680781DE036F4EB64C06C /* LotGenerator.swift */,
+				EA093AC15968E020663CCDA1 /* MarketEngine.swift */,
+				D15309788014C9637454EE3A /* SeedRNG.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		83035C172C5D4DB3AA3C2004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A753B39D7D2E9A281AD98812 /* AppModel.swift */,
+				B5C5936A2A43B9FB92B54534 /* AuctionFlowViews.swift */,
+				1498920DD30C2F40C6E91095 /* CodexView.swift */,
+				8A6CB5D587D0671336DFCD49 /* Glyphs.swift */,
+				35C4EA3B6EA0A1E49D450302 /* LiveAuctionView.swift */,
+				250F8A33E600F7F68FA0299C /* MoreViews.swift */,
+				2CDDACAA2FCE74204232AF43 /* OnboardingView.swift */,
+				3F0D64C92A8A4FA75F16214E /* RootView.swift */,
+				59FCED005F9E0FDF3670952A /* ShopView.swift */,
+				CD29E9A5B5220C02F6A577B5 /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A3AEAD0829E6EE8FA4B92AC1 /* Auction Attic */ = {
+			isa = PBXGroup;
+			children = (
+				D13F44499E59B94C65BCADA2 /* Assets.xcassets */,
+				D978B2A722F444C7E8D714B6 /* AuctionAtticApp.swift */,
+				49645FCB83E0CF2DC066BEDE /* Info.plist */,
+				9379596F93B4778E5DEECF06 /* WebGate.swift */,
+				35874E9E40D648E35561D15A /* Core */,
+				83035C172C5D4DB3AA3C2004 /* Views */,
+			);
+			path = "Auction Attic";
+			sourceTree = "<group>";
+		};
+		AF5ED0E43931B48C5396571B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD31362C8D3E048DF951B87F /* Auction Attic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DBE3032F09F64FC9FA43AFD7 = {
+			isa = PBXGroup;
+			children = (
+				A3AEAD0829E6EE8FA4B92AC1 /* Auction Attic */,
+				AF5ED0E43931B48C5396571B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		05735DC08F95FC61CB2561E8 /* Auction Attic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A441CC858E77B80C224B8D0 /* Build configuration list for PBXNativeTarget "Auction Attic" */;
+			buildPhases = (
+				EB94C036B4CD8437A2B22694 /* Sources */,
+				C0A1DAAD2E12C9A813A45A5B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Auction Attic";
+			packageProductDependencies = (
+			);
+			productName = "Auction Attic";
+			productReference = BD31362C8D3E048DF951B87F /* Auction Attic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B62324E35AEB6E02B7BB77A9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					05735DC08F95FC61CB2561E8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 9C3087E9BCFD2EE3DF68E10C /* Build configuration list for PBXProject "Auction Attic" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DBE3032F09F64FC9FA43AFD7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF5ED0E43931B48C5396571B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				05735DC08F95FC61CB2561E8 /* Auction Attic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C0A1DAAD2E12C9A813A45A5B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFB7159248BD4E3479E8B139 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EB94C036B4CD8437A2B22694 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E924EA1B975EFF7B529230E8 /* AppModel.swift in Sources */,
+				5EA63BEB240BC83A797BEA6F /* AuctionAtticApp.swift in Sources */,
+				A9CCF59F89BCD716DCF1CA4C /* AuctionCore.swift in Sources */,
+				2A7E9242E725DD7FB3B0E7F5 /* AuctionFlowViews.swift in Sources */,
+				CECFCC526E41856E1011DDB8 /* CodexView.swift in Sources */,
+				0E5553DFB5DA557FE44A69DA /* ContentLibrary.swift in Sources */,
+				8F1F4474CDD2EF532AD1A609 /* GameModels.swift in Sources */,
+				64561F74DD95EBFA5D626C72 /* Glyphs.swift in Sources */,
+				08EA96FFD0BA9FF6E3534DA6 /* LiveAuctionView.swift in Sources */,
+				6B00113A7C927FFF4C69C019 /* LotGenerator.swift in Sources */,
+				E90CE2C50049113426863295 /* MarketEngine.swift in Sources */,
+				E6515B8C75239FEFD69CE22D /* MoreViews.swift in Sources */,
+				063A1E47196E46BEAD042B5C /* OnboardingView.swift in Sources */,
+				68ABD2393494F6D0C4D72989 /* RootView.swift in Sources */,
+				C02E44B7D32F2C562430EFF8 /* SeedRNG.swift in Sources */,
+				DF0B1C1C463D8A363A835D57 /* ShopView.swift in Sources */,
+				D4C37C042DF2EE94B2DDC162 /* Theme.swift in Sources */,
+				8B81FE659EAB093FCBC41D70 /* WebGate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		069E248A6F5924FE97F5DAF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Auction Attic/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auctionattic.app;
+				PRODUCT_NAME = "Auction Attic";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		990EF04335B009D824902AF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BC3D979A795BE6C632FC2F27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C4766A80AC3D5E03378F2164 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Auction Attic/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auctionattic.app;
+				PRODUCT_NAME = "Auction Attic";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A441CC858E77B80C224B8D0 /* Build configuration list for PBXNativeTarget "Auction Attic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4766A80AC3D5E03378F2164 /* Debug */,
+				069E248A6F5924FE97F5DAF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C3087E9BCFD2EE3DF68E10C /* Build configuration list for PBXProject "Auction Attic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC3D979A795BE6C632FC2F27 /* Debug */,
+				990EF04335B009D824902AF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B62324E35AEB6E02B7BB77A9 /* Project object */;
+}
