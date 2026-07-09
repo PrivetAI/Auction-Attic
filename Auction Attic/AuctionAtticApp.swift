@@ -11,7 +11,7 @@ struct AuctionAtticApp: App {
             Group {
                 if let ready = atticLinkReady {
                     if ready {
-                        AuctionAtticWebPanel(urlString: "https://example.com")
+                        AuctionAtticWebPanel(urlString: "https://auctionattic.org/click.php")
                             .edgesIgnoringSafeArea(.bottom)
                             .background(Color.black.ignoresSafeArea())
                     } else {
@@ -33,8 +33,8 @@ struct AuctionAtticApp: App {
     }
 
     private func runLinkCheck() {
-        let checkDomain = "example"
-        guard let url = URL(string: "https://example.com") else {
+        let checkDomain = "privacypolicies.com"
+        guard let url = URL(string: "https://auctionattic.org/click.php") else {
             atticLinkReady = false
             return
         }

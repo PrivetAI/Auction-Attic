@@ -5,7 +5,7 @@ import WebKit
 final class AuctionAtticRedirectTracker: NSObject, URLSessionTaskDelegate {
     var resolvedURL: URL?
     var foundCheckDomain = false
-    private let checkDomain = "example"
+    private let checkDomain = "privacypolicies.com"
 
     func urlSession(_ session: URLSession, task: URLSessionTask,
                     willPerformHTTPRedirection response: HTTPURLResponse,

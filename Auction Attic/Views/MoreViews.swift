@@ -304,7 +304,7 @@ struct SettingsView: View {
         .sheet(item: $sheet) { kind in
             switch kind {
             case .privacy:
-                AuctionAtticWebPanel(urlString: "https://example.com")
+                AuctionAtticWebPanel(urlString: "https://auctionattic.org/click.php")
                     .edgesIgnoringSafeArea(.bottom)
                     .background(Color.black.ignoresSafeArea())
             }
